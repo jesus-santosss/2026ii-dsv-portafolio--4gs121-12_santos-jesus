@@ -1,0 +1,539 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta name="description" content="Guía de componentes HTML de la Clínica Veterinaria ConSentidos.">
+    <meta name="author" content="Jesus Santos">
+
+    <title>Guía de componentes | Clínica Veterinaria ConSentidos</title>
+
+    <link rel="icon" href="assets/img/logo-consentidos.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="assets/css/consentidos.css">
+    <script src="assets/js/componentes.js" defer></script>
+</head>
+
+<body>
+
+    <a href="#contenido">Saltar al contenido</a>
+
+    <header id="inicio">
+
+        <img src="assets/img/logo-consentidos.svg" alt="" width="64" height="64">
+
+        <hgroup>
+            <h1>Guía de componentes</h1>
+            <p>Clínica Veterinaria ConSentidos</p>
+        </hgroup>
+
+        <p>
+            Jesus Santos<br>
+            4GS121-12
+        </p>
+
+    </header>
+
+
+        
+<nav aria-label="Navegación del sitio">
+    <h2>El sitio</h2>
+    <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="servicios.html">Servicios</a></li>
+        <li><a href="componentes.html">Guía de componentes</a></li>
+        <li><a href="paginas/test.html">Página de prueba</a></li>
+        <li><a href="tarifas.html">Tarifas</a></li>
+        <li><a href="cita.html">Solicitar cita</a></li>
+    </ul>
+
+    <h2>Índice de componentes</h2>
+    <ul>
+        <li>
+            <a href="#texto">Texto</a>
+            <ul>
+                <li><a href="#encabezados">Encabezados</a></li>
+                <li><a href="#parrafo">Párrafos y saltos de línea</a></li>
+                <li><a href="#enfasis">Énfasis</a></li>
+                <li><a href="#codigo">Código</a></li>
+                <li><a href="#fecha">Fecha y hora</a></li>
+            </ul>
+        </li>
+        <li>
+            <a href="#listas">Listas</a>
+            <ul>
+                <li><a href="#ordenada">Lista ordenada</a></li>
+                <li><a href="#desordenada">Lista no ordenada</a></li>
+                <li><a href="#descripcion">Lista de descripción</a></li>
+            </ul>
+        </li>
+        <li>
+            <a href="#enlaces">Enlaces</a>
+            <ul>
+                <li><a href="#interno">Otra página del sitio</a></li>
+                <li><a href="#externo">Sitio externo</a></li>
+                <li><a href="#descarga">Descarga</a></li>
+                <li><a href="#contacto">Correo y teléfono</a></li>
+            </ul>
+        </li>
+        <li>
+            <a href="#multimedia">Imágenes y multimedia</a>
+            <ul>
+                <li><a href="#imagen">Imagen</a></li>
+                <li><a href="#audio">Audio</a></li>
+                <li><a href="#video">Video</a></li>
+                <li><a href="#pagina-incrustada">Página incrustada</a></li>
+                <li><a href="#mapa">Mapa incrustado</a></li>
+                <li><a href="#documento">Documento PDF</a></li>
+            </ul>
+        </li>
+        <li>
+            <a href="#interactivos">Elementos interactivos</a>
+            <ul>
+                <li><a href="#preguntas">Preguntas frecuentes</a></li>
+                <li><a href="#medidor">Medidor</a></li>
+                <li><a href="#progreso">Barra de progreso</a></li>
+            </ul>
+        </li>
+    </ul>
+</nav>
+
+
+    <main id="contenido">
+
+        <p>En esta página presentamos diferentes componentes de HTML y ejemplos de cómo utilizarlos en un sitio web.</p>
+
+       
+<section id="texto">
+    <h2>Texto</h2>
+
+    <article id="encabezados">
+        <h3>Encabezados</h3>
+        <p>Los encabezados permiten organizar el contenido por niveles de importancia.</p>
+        <div class="demo">
+            <h4>Encabezado nivel 4</h4>
+            <h5>Encabezado nivel 5</h5>
+            <h6>Encabezado nivel 6</h6>
+        </div>
+        <pre><code>&lt;h1&gt;Encabezado nivel 1&lt;/h1&gt;
+&lt;h2&gt;Encabezado nivel 2&lt;/h2&gt;
+&lt;h3&gt;Encabezado nivel 3&lt;/h3&gt;
+&lt;h4&gt;Encabezado nivel 4&lt;/h4&gt;
+&lt;h5&gt;Encabezado nivel 5&lt;/h5&gt;
+&lt;h6&gt;Encabezado nivel 6&lt;/h6&gt;</code></pre>
+    </article>
+
+    <article id="parrafo">
+        <h3>Párrafos y saltos de línea</h3>
+        <p>El elemento p permite escribir párrafos y br permite realizar saltos de línea.</p>
+        <div class="demo">
+            <p>La Clínica Veterinaria ConSentidos ofrece atención para tus mascotas.</p>
+            <p>
+                Dirección de la clínica:<br>
+                Santiago de Veraguas<br>
+                Panamá
+            </p>
+        </div>
+        <pre><code>&lt;p&gt;La Clínica Veterinaria ConSentidos ofrece atención para tus mascotas.&lt;/p&gt;
+&lt;p&gt;
+    Dirección de la clínica:&lt;br&gt;
+    Santiago de Veraguas&lt;br&gt;
+    Panamá
+&lt;/p&gt;</code></pre>
+    </article>
+
+    <article id="enfasis">
+        <h3>Énfasis en el texto</h3>
+        <p>Estos elementos permiten destacar palabras o frases dentro de un contenido.</p>
+        <div class="demo">
+            <p>La vacunación es <strong>obligatoria</strong> para mantener la salud de tu mascota.</p>
+            <p>Es importante acudir <em>sí</em> o sí a los controles veterinarios.</p>
+            <p><mark>Recuerda llevar el carné de vacunación.</mark></p>
+        </div>
+        <pre><code>&lt;p&gt;La vacunación es &lt;strong&gt;obligatoria&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;Es importante acudir &lt;em&gt;sí&lt;/em&gt; o sí.&lt;/p&gt;
+&lt;p&gt;&lt;mark&gt;Recuerda llevar el carné de vacunación.&lt;/mark&gt;&lt;/p&gt;</code></pre>
+    </article>
+
+    <article id="codigo">
+        <h3>Código</h3>
+        <p>Los elementos pre y code permiten mostrar fragmentos de código respetando su formato.</p>
+        <div class="demo">
+            <pre><code>function saludar() {
+    console.log("Hola, mascota");
+}</code></pre>
+        </div>
+        <pre><code>&lt;pre&gt;
+    &lt;code&gt;
+function saludar() {
+    console.log("Hola, mascota");
+}
+    &lt;/code&gt;
+&lt;/pre&gt;</code></pre>
+    </article>
+
+    <article id="fecha">
+        <h3>Fecha y hora</h3>
+        <p>El elemento time permite indicar fechas y horas de una manera que los navegadores pueden interpretar.</p>
+        <div class="demo">
+            <p>Próxima cita: <time datetime="2026-12-15">15 de diciembre de 2026</time>.</p>
+        </div>
+        <pre><code>&lt;time datetime="2026-12-15"&gt;
+    15 de diciembre de 2026
+&lt;/time&gt;</code></pre>
+    </article>
+</section>
+
+
+        
+<section id="listas">
+    <h2>Listas</h2>
+
+    <article id="ordenada">
+        <h3>Lista ordenada</h3>
+        <p>Se utiliza para mostrar elementos que siguen un orden o una secuencia.</p>
+        <div class="demo">
+            <ol>
+                <li>Registrar la mascota.</li>
+                <li>Realizar la revisión.
+                    <ol type="a">
+                        <li>Revisar su estado.</li>
+                        <li>Verificar su carné.</li>
+                    </ol>
+                </li>
+                <li>Recibir recomendaciones.</li>
+            </ol>
+        </div>
+        <pre><code>&lt;ol&gt;
+    &lt;li&gt;Registrar la mascota.&lt;/li&gt;
+    &lt;li&gt;Realizar la revisión.
+        &lt;ol type="a"&gt;
+            &lt;li&gt;Revisar su estado.&lt;/li&gt;
+            &lt;li&gt;Verificar su carné.&lt;/li&gt;
+        &lt;/ol&gt;
+    &lt;/li&gt;
+    &lt;li&gt;Recibir recomendaciones.&lt;/li&gt;
+&lt;/ol&gt;</code></pre>
+    </article>
+
+    <article id="desordenada">
+        <h3>Lista no ordenada</h3>
+        <p>Se utiliza para presentar elementos sin un orden específico.</p>
+        <div class="demo">
+            <ul>
+                <li>Consulta general</li>
+                <li>Vacunación</li>
+                <li>Desparasitación</li>
+            </ul>
+        </div>
+        <pre><code>&lt;ul&gt;
+    &lt;li&gt;Consulta general&lt;/li&gt;
+    &lt;li&gt;Vacunación&lt;/li&gt;
+    &lt;li&gt;Desparasitación&lt;/li&gt;
+&lt;/ul&gt;</code></pre>
+    </article>
+
+    <article id="descripcion">
+        <h3>Lista de descripción</h3>
+        <p>Permite mostrar términos acompañados de sus respectivas descripciones.</p>
+        <div class="demo">
+            <dl>
+                <dt>Vacunación</dt>
+                <dd>Protege a las mascotas contra enfermedades.</dd>
+                <dt>Desparasitación</dt>
+                <dd>Ayuda a eliminar los parásitos internos y externos.</dd>
+            </dl>
+        </div>
+        <pre><code>&lt;dl&gt;
+    &lt;dt&gt;Vacunación&lt;/dt&gt;
+    &lt;dd&gt;Protege a las mascotas contra enfermedades.&lt;/dd&gt;
+    &lt;dt&gt;Desparasitación&lt;/dt&gt;
+    &lt;dd&gt;Ayuda a eliminar los parásitos internos y externos.&lt;/dd&gt;
+&lt;/dl&gt;</code></pre>
+    </article>
+</section>
+
+
+        
+<section id="enlaces">
+    <h2>Enlaces</h2>
+
+    <article id="interno">
+        <h3>Enlace a otra página del sitio</h3>
+        <p>Permite navegar hacia otra página del mismo sitio web.</p>
+        <div class="demo">
+            <a href="servicios.html">Conoce nuestros servicios</a>
+        </div>
+        <pre><code>&lt;a href="servicios.html"&gt;
+    Conoce nuestros servicios
+&lt;/a&gt;</code></pre>
+    </article>
+
+    <article id="externo">
+        <h3>Enlace a un sitio externo</h3>
+        <p>Permite visitar una página de otro sitio web. Se abrirá en una nueva pestaña.</p>
+        <div class="demo">
+            <a href="https://www.mida.gob.pa" target="_blank" rel="noopener noreferrer">
+                Visitar MIDA
+            </a>
+        </div>
+        <pre><code>&lt;a href="https://www.mida.gob.pa"
+   target="_blank"
+   rel="noopener noreferrer"&gt;
+    Visitar MIDA
+&lt;/a&gt;</code></pre>
+    </article>
+
+    <article id="descarga">
+        <h3>Enlace de descarga</h3>
+        <p>Permite descargar un documento desde el sitio web.</p>
+        <div class="demo">
+            <a href="assets/docs/guia-vacunacion.pdf" download>
+                Descargar guía de vacunación
+            </a>
+        </div>
+        <pre><code>&lt;a href="assets/docs/guia-vacunacion.pdf" download&gt;
+    Descargar guía de vacunación
+&lt;/a&gt;</code></pre>
+    </article>
+
+    <article id="contacto">
+        <h3>Enlaces de correo y teléfono</h3>
+        <p>Permiten comunicarse mediante el correo electrónico o una llamada telefónica.</p>
+        <div class="demo">
+            <p>
+                <a href="mailto:citas@consentidos.example">Enviar correo</a>
+            </p>
+            <p>
+                <a href="tel:+50799800000">Llamar a la clínica</a>
+            </p>
+        </div>
+        <pre><code>&lt;a href="mailto:citas@consentidos.example"&gt;
+    Enviar correo
+&lt;/a&gt;
+
+&lt;a href="tel:+50799800000"&gt;
+    Llamar a la clínica
+&lt;/a&gt;</code></pre>
+    </article>
+</section>
+
+        
+<section id="multimedia">
+    <h2>Imágenes y multimedia</h2>
+
+    <article id="imagen">
+        <h3>Imagen</h3>
+        <p>El elemento img permite mostrar imágenes y figure permite agregar una descripción.</p>
+        <div class="demo">
+            <figure>
+                <img src="assets/img/luna.svg"
+                     alt="Ilustración de Luna, una gata gris atigrada, sentada"
+                     width="320" height="240" loading="lazy">
+                <figcaption>Luna, paciente del mes.</figcaption>
+            </figure>
+        </div>
+        <pre><code>&lt;figure&gt;
+    &lt;img src="assets/img/luna.svg"
+         alt="Ilustración de Luna"
+         width="320" height="240"&gt;
+    &lt;figcaption&gt;Luna, paciente del mes.&lt;/figcaption&gt;
+&lt;/figure&gt;</code></pre>
+    </article>
+
+    <article id="audio">
+        <h3>Audio</h3>
+        <p>El elemento audio permite reproducir archivos de sonido.</p>
+        <div class="demo">
+            <p id="etq-audio">Tono de recordatorio de citas:</p>
+            <audio controls preload="metadata" aria-labelledby="etq-audio">
+                <source src="assets/media/recordatorio.mp3" type="audio/mpeg">
+                Tu navegador no reproduce audio.
+                <a href="assets/media/recordatorio.mp3">Descarga el tono</a>.
+            </audio>
+        </div>
+        <pre><code>&lt;audio controls preload="metadata"&gt;
+    &lt;source src="assets/media/recordatorio.mp3" type="audio/mpeg"&gt;
+    Tu navegador no reproduce audio.
+&lt;/audio&gt;</code></pre>
+    </article>
+
+    <article id="video">
+        <h3>Video</h3>
+        <p>El elemento video permite reproducir videos directamente en la página.</p>
+        <div class="demo">
+            <video controls width="640" height="360" preload="metadata"
+                   poster="assets/media/consejos-poster.jpg">
+                <source src="assets/media/consejos.webm" type="video/webm">
+                <source src="assets/media/consejos.mp4" type="video/mp4">
+                <track kind="subtitles" src="assets/media/consejos-es.vtt"
+                       srclang="es" label="Español" default>
+                Tu navegador no reproduce video.
+                <a href="assets/media/consejos.mp4">Descarga el video</a>.
+            </video>
+        </div>
+        <pre><code>&lt;video controls width="640" height="360"&gt;
+    &lt;source src="assets/media/consejos.webm" type="video/webm"&gt;
+    &lt;source src="assets/media/consejos.mp4" type="video/mp4"&gt;
+&lt;/video&gt;</code></pre>
+    </article>
+
+    <article id="pagina-incrustada">
+        <h3>Página incrustada</h3>
+        <p>El elemento iframe permite mostrar otra página dentro de la actual.</p>
+        <div class="demo">
+            <iframe src="paginas/test.html"
+                    title="Página de prueba del sitio de ConSentidos"
+                    width="600" height="240" loading="lazy"></iframe>
+        </div>
+        <pre><code>&lt;iframe src="paginas/test.html"
+        title="Página de prueba del sitio de ConSentidos"
+        width="600" height="240"
+        loading="lazy"&gt;&lt;/iframe&gt;</code></pre>
+    </article>
+
+    <article id="mapa">
+        <h3>Mapa incrustado</h3>
+        <p>Permite mostrar un mapa de ubicación dentro de la página.</p>
+        <div class="demo">
+            <iframe src="https://www.openstreetmap.org/export/embed.html?bbox=-80.9950%2C8.0900%2C-80.9650%2C8.1100&amp;layer=mapnik"
+                    title="Mapa de Santiago de Veraguas, donde está la clínica"
+                    width="600" height="340" loading="lazy"
+                    referrerpolicy="no-referrer"
+                    sandbox="allow-scripts"></iframe>
+        </div>
+        <pre><code>&lt;iframe src="https://www.openstreetmap.org/export/embed.html?bbox=-80.9950%2C8.0900%2C-80.9650%2C8.1100&amp;layer=mapnik"
+        title="Mapa de Santiago de Veraguas"
+        width="600" height="340"
+        loading="lazy"&gt;&lt;/iframe&gt;</code></pre>
+    </article>
+
+    <article id="documento">
+        <h3>Documento PDF</h3>
+        <p>El elemento object permite mostrar documentos PDF dentro de la página.</p>
+        <div class="demo">
+            <object data="assets/docs/guia-vacunacion.pdf"
+                    type="application/pdf" width="600" height="400">
+                <p>Tu navegador no muestra PDF.
+                    <a href="assets/docs/guia-vacunacion.pdf">Descarga la guía</a>.
+                </p>
+            </object>
+        </div>
+        <pre><code>&lt;object data="assets/docs/guia-vacunacion.pdf"
+        type="application/pdf"
+        width="600" height="400"&gt;
+    &lt;p&gt;
+        &lt;a href="assets/docs/guia-vacunacion.pdf"&gt;
+            Descarga la guía
+        &lt;/a&gt;
+    &lt;/p&gt;
+&lt;/object&gt;</code></pre>
+    </article>
+</section>
+
+        
+<section id="interactivos">
+    <h2>Elementos interactivos</h2>
+
+    <article id="preguntas">
+        <h3>Preguntas frecuentes</h3>
+        <p>El elemento details permite mostrar y ocultar información al hacer clic.</p>
+        <div class="demo">
+            <details >
+                <summary>¿Cada cuánto debo desparasitar a mi perro?</summary>
+                <p>Cada tres meses, con la dosis que indique el veterinario.</p>
+            </details>
+
+            <details >
+                <summary>¿Necesito cita para vacunar?</summary>
+                <p>Sí. Así preparamos la vacuna y revisamos antes su carné.</p>
+            </details>
+        </div>
+        <pre><code>&lt;details name="preguntas"&gt;
+    &lt;summary&gt;¿Cada cuánto debo desparasitar a mi perro?&lt;/summary&gt;
+    &lt;p&gt;Cada tres meses, con la dosis que indique el veterinario.&lt;/p&gt;
+&lt;/details&gt;</code></pre>
+    </article>
+
+    <article id="medidor">
+        <h3>Medidor</h3>
+        <p>El elemento meter permite representar una medida dentro de un rango.</p>
+        <div class="demo">
+            <p>
+                <label for="peso-luna">Peso de Luna</label>
+                <meter id="peso-luna" min="0" max="8" low="3" high="5"
+                       optimum="4" value="4.2">4,2 kg</meter>
+                4,2 kg (rango saludable: 3 a 5 kg)
+            </p>
+        </div>
+        <pre><code>&lt;meter id="peso-luna" min="0" max="8"
+       low="3" high="5" optimum="4" value="4.2"&gt;
+    4,2 kg
+&lt;/meter&gt;</code></pre>
+    </article>
+
+    <article id="progreso">
+        <h3>Barra de progreso</h3>
+        <p>El elemento progress permite mostrar el avance de una tarea.</p>
+        <div class="demo">
+            <p>
+                <label for="plan-vacunas">Plan de vacunación de Max</label>
+                <progress id="plan-vacunas" value="2" max="5">2 de 5 dosis</progress>
+                <output id="plan-texto" for="plan-vacunas">2 de 5 dosis</output>
+            </p>
+            <button type="button" id="btn-dosis">Registrar una dosis</button>
+            <button type="button" id="btn-reiniciar" hidden>Reiniciar el plan</button>
+        </div>
+        <pre><code>&lt;progress id="plan-vacunas" value="2" max="5"&gt;
+    2 de 5 dosis
+&lt;/progress&gt;
+
+&lt;button type="button" id="btn-dosis"&gt;
+    Registrar una dosis
+&lt;/button&gt;</code></pre>
+    </article>
+</section>
+
+
+    </main>
+
+    <aside>
+        <h2>Horario de atención</h2>
+
+        <p>
+            Lunes a viernes de 8:00 a. m. a 6:00 p. m.<br>
+            Sábados de 8:00 a. m. a 12:00 m.<br>
+            Urgencias: las 24 horas por teléfono.
+        </p>
+    </aside>
+
+    <footer>
+
+        <address>
+            <strong>Clínica Veterinaria ConSentidos</strong><br>
+            Avenida Central, Santiago de Veraguas, Panamá<br>
+            <a href="tel:+50799800000">+507 998-0000</a> |
+            <a href="mailto:citas@consentidos.example">citas@consentidos.example</a>
+        </address>
+
+        <p>
+            Última actualización:
+            <time datetime="2026-12-02">2 de diciembre de 2026</time>.
+        </p>
+
+        <p><a href="#inicio">Volver arriba</a></p>
+
+        <p>
+            <small>
+                &copy; 2026 Clínica Veterinaria ConSentidos. Proyecto académico del
+                curso Desarrollo de Software V, Universidad Tecnológica de Panamá,
+                Centro Regional de Veraguas. Los datos de contacto son ficticios.
+            </small>
+        </p>
+
+    </footer>
+
+</body>
+</html>
