@@ -1,0 +1,52 @@
+/* =====================================================================
+   tablas.css — Laboratorio 3 · Biblioteca Universitaria (integrante B)
+   Las dos tablas de catalogo.html: la Colección General y Mis préstamos.
+
+   1. Contenedor desplazable
+   2. Tabla, título y celdas
+   3. Encabezados de dos niveles y filas alternas
+   4. Columna de títulos fija al desplazarse
+   5. Números y estados: agotado y límite de renovaciones
+   6. Pie de la tabla
+   ===================================================================== */
+
+/* ---------------------------------------------------------------------
+   1. Contenedor desplazable (div tabindex="0" role="region")
+      En el teléfono la tabla no cabe: el contenedor se desplaza en
+      horizontal y la página no. Como recibe el foco con Tab, su foco
+      debe verse (el de base.css ya lo cubre).
+   --------------------------------------------------------------------- */
+
+
+/* ---------------------------------------------------------------------
+   2. Tabla, título y celdas
+   --------------------------------------------------------------------- */
+
+
+/* ---------------------------------------------------------------------
+   3. Encabezados de dos niveles y filas alternas
+      thead con el color de la cabecera del sitio; el encabezado común
+      (scope="colgroup") se centra sobre sus dos columnas.
+   --------------------------------------------------------------------- */
+
+
+/* ---------------------------------------------------------------------
+   4. Columna de títulos fija al desplazarse
+      Cuando el contenedor se desplaza en horizontal, el título del libro
+      se queda a la vista (position: sticky dentro del contenedor). Necesita
+      fondo opaco para tapar las celdas que pasan por debajo.
+   --------------------------------------------------------------------- */
+
+
+/* ---------------------------------------------------------------------
+   5. Números y estados
+      Las cantidades se alinean a la derecha y con cifras del mismo
+      ancho, para compararlas en columna. El dato ya está en el texto
+      (0, 3 de 3): el color y el fondo solo lo realzan.
+   --------------------------------------------------------------------- */
+
+
+/* ---------------------------------------------------------------------
+   6. Pie de la tabla
+   --------------------------------------------------------------------- */
+

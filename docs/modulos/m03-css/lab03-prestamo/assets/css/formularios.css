@@ -1,0 +1,62 @@
+/* =====================================================================
+   formularios.css — Laboratorio 3 · Biblioteca Universitaria (integrante C)
+   El formulario de prestamo.html. Mobile First: en el teléfono cada
+   etiqueta va encima de su campo; desde 48em, en dos columnas con Grid.
+
+   1. Grupos de campos (fieldset y legend)
+   2. Campos de texto, fecha y área de texto
+   3. Dos columnas desde 48em
+   4. Grupo de ejemplares: botones de opción y e.1 deshabilitado
+   5. Casillas de las condiciones
+   6. Estados: inválido tras interactuar
+   7. Botones
+   ===================================================================== */
+
+/* ---------------------------------------------------------------------
+   1. Grupos de campos
+      Cada fieldset es una tarjeta y una cuadrícula de una columna; gap
+      separa los controles sin márgenes en cada uno.
+   --------------------------------------------------------------------- */
+
+
+/* ---------------------------------------------------------------------
+   2. Campos de texto, fecha y área de texto
+   --------------------------------------------------------------------- */
+
+
+/* ---------------------------------------------------------------------
+   3. Dos columnas desde 48em
+      Etiquetas en la primera columna; campos y ayudas en la segunda.
+      El grupo de ejemplares y las casillas ocupan la fila completa.
+   --------------------------------------------------------------------- */
+
+
+/* ---------------------------------------------------------------------
+   4. Grupo de ejemplares
+      Grid de dos columnas (botón | etiqueta): en el teléfono, un
+      ejemplar por línea; desde 48em, los tres en fila. Así el botón
+      nunca se separa de su etiqueta. accent-color da el color del sitio
+      sin redibujar los controles. El e.1 deshabilitado se ve tachado y
+      su explicación (aria-describedby) sigue a la vista.
+   --------------------------------------------------------------------- */
+
+
+/* ---------------------------------------------------------------------
+   5. Casillas de las condiciones
+      La casilla y su etiqueta, lado a lado aunque el texto ocupe varias
+      líneas.
+   --------------------------------------------------------------------- */
+
+
+/* ---------------------------------------------------------------------
+   6. Estados
+      :user-invalid solo se activa después de que el usuario toca el
+      campo o intenta enviar: no marca en rojo un formulario recién
+      abierto. El borde más grueso no depende solo del color.
+   --------------------------------------------------------------------- */
+
+
+/* ---------------------------------------------------------------------
+   7. Botones
+   --------------------------------------------------------------------- */
+

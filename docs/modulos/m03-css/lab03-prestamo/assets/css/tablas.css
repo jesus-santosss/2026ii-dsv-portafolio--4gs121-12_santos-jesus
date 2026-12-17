@@ -1,0 +1,116 @@
+
+/* =====================================================================
+   tablas.css — Laboratorio 3 · Biblioteca Universitaria (integrante B)
+   Las dos tablas de catalogo.html: la Colección General y Mis préstamos.
+
+   1. Contenedor desplazable
+   2. Tabla, título y celdas
+   3. Encabezados de dos niveles y filas alternas
+   4. Columna de títulos fija al desplazarse
+   5. Números y estados: agotado y límite de renovaciones
+   6. Pie de la tabla
+   ===================================================================== */
+
+/* ---------------------------------------------------------------------
+   1. Contenedor desplazable
+   --------------------------------------------------------------------- */
+
+[role="region"] {
+    overflow-x: auto;
+    max-width: 100%;
+    border: 1px solid var(--texto-suave);
+    border-radius: var(--radio);
+    background-color: var(--superficie);
+    margin-bottom: var(--e-3);
+}
+
+/* ---------------------------------------------------------------------
+   2. Tabla, título y celdas
+   --------------------------------------------------------------------- */
+
+table {
+    width: 100%;
+    min-width: 42rem;
+    border-collapse: collapse;
+    color: var(--tinta);
+}
+
+caption {
+    padding: var(--e-2);
+    font-family: var(--fuente-principal);
+    font-weight: 700;
+    font-size: 1.2rem;
+    text-align: left;
+    color: var(--tinta);
+}
+
+th,
+td {
+    padding: var(--e-2);
+    border: 1px solid var(--texto-suave);
+    text-align: left;
+}
+
+/* ---------------------------------------------------------------------
+   3. Encabezados de dos niveles y filas alternas
+   --------------------------------------------------------------------- */
+
+thead {
+    background-color: var(--tinta);
+    color: var(--fondo);
+}
+
+thead th {
+    text-align: center;
+}
+
+thead th[scope="colgroup"] {
+    text-align: center;
+}
+
+tbody tr:nth-child(even) {
+    background-color: var(--fondo);
+}
+
+/* ---------------------------------------------------------------------
+   4. Columna de títulos fija al desplazarse
+   --------------------------------------------------------------------- */
+
+tbody th[scope="row"] {
+    position: sticky;
+    left: 0;
+    background-color: var(--superficie);
+    z-index: 1;
+}
+
+tbody tr:nth-child(even) th[scope="row"] {
+    background-color: var(--fondo);
+}
+
+/* ---------------------------------------------------------------------
+   5. Números y estados
+   --------------------------------------------------------------------- */
+
+td {
+    font-variant-numeric: tabular-nums;
+}
+
+td.agotado,
+td.limite {
+    color: var(--error);
+    font-weight: 700;
+}
+
+/* ---------------------------------------------------------------------
+   6. Pie de la tabla
+   --------------------------------------------------------------------- */
+
+tfoot {
+    font-weight: 700;
+    background-color: var(--fondo);
+}
+
+tfoot th,
+tfoot td {
+    border-top: 2px solid var(--tinta);
+}
